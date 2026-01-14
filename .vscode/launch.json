@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug (OpenOCD)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/nucleo-l152re.elf",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32l1.cfg"
+            ],
+            "svdFile": "",
+            "runToEntryPoint": "main",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Attach (OpenOCD)",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/nucleo-l152re.elf",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32l1.cfg"
+            ]
+        }
+    ]
+}
